@@ -1,1 +1,0 @@
-# Public keys of the Approved list, one to a line (python3 sign.py keygen adds yours).
