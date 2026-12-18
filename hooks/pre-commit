@@ -1,0 +1,6 @@
+#!/bin/sh
+# Signs catalog.json when a commit changes it (git config core.hooksPath hooks).
+if git diff --cached --name-only | grep -qx "catalog.json"; then
+    python3 sign.py || exit 1
+    git add catalog.json catalog.json.sig
+fi
