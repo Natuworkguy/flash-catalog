@@ -74,6 +74,18 @@
       "about": "Shows Flash's work in Isola's island: its plan as a live checklist, a banner when it needs you or is done, a ping when a spark mentions you, and a Hey Flash conversation as it is spoken.",
       "screenshots": [],
       "official": true
+    },
+    {
+      "name": "riptide",
+      "title": "Riptide",
+      "source": "github@Natuworkguy/Riptide",
+      "category": "Creative",
+      "by": "XN Software",
+      "icon": "riptide.svg",
+      "blurb": "Send pictures and 3D models to Riptide, build 3D worlds there, and call with a face and a voice.",
+      "about": "Sends the pictures and 3D models Flash makes to the project open in Riptide, as layers to animate or put in a video, and builds 3D worlds there to film. A Send to Riptide button sits on any 3D model or picture, and /riptide sends the newest one. It also brings a video call engine: Flash calls someone with a face and a voice drawn in Riptide, and hears them as text. Riptide runs on your computer; set its address in the extension's settings.",
+      "screenshots": [],
+      "official": true
     }
   ]
 }
